@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@keyframes infinite-loading {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-infinite-loading {
+  animation: infinite-loading 1.6s infinite linear;
+}
